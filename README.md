@@ -1,9 +1,8 @@
-# Integrantes
+# MQTT: Last Will and Retain Flag
 
-- Edson Hila Guillen Lopes, RA: 1959483.
-- Lucas Vilas Boas Marcelino Valente, RA: 1965387.
+Python demo of two MQTT features used in IoT systems: Last Will and Testament, which reports a device that drops unexpectedly, and the Retain Flag, which gives new subscribers the last known value. It includes an embedded local broker, so no extra setup is needed.
 
-# Trabalho MQTT: Last Will e Retain Flag
+Projeto acadêmico feito por Edson Guillen e Lucas Valente. A documentação abaixo está em português.
 
 - projeto feito em `Python`
 - o script sobe um broker MQTT local embutido em `127.0.0.1:18883`
